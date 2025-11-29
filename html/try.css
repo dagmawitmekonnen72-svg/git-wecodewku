@@ -1,0 +1,89 @@
+h2 {
+  text-align: center;
+  margin-left: 70px;
+  font-size: 35px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.ig {
+  border-radius: 50%;
+  width: 80px;
+  margin-left: 1200px;
+}
+.about {
+  margin-top: -80px;
+}
+.p1 {
+  text-align: center;
+  font-size: large;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  width: 700px;
+  float: center;
+}
+
+.text-box {
+  display: flex;
+  justify-content: center;
+}
+tr :hover {
+  color: blue;
+  background-color: aquamarine;
+}
+.log {
+  background-color: aqua;
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+
+
+}
+.log:hover{
+  background-color: aqua;
+  color:black;
+}
+input{
+  width 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+input:hover{
+  color: aquamarine;
+}
+label:hover{
+  color: blue;
+}
+button{
+  justify-content: center;
+}
+button:hover{
+  color: blue;
+  background-color: rgb(120, 120, 223);
+}
+.u{
+  background-color: aqua;
+  width: 350px;
+  margin: 50px auto;
+  background: gray;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+
+}
+.u:hover{
+  color: blue;
+}
+table{
+  background-color: aqua;
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+
+}
