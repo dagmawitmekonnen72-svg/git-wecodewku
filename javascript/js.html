@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="b">bbb</h1>
+    <form id="form">
+        <input type="password" id="password" placeholder="enter your password" />
+        <button type="submit">submit</button>
+        <h1 id="heading"></h1>
+    </form>
+    <script>
+        const form = document.getElementById("form");
+            const displayText = document.getElementById("heading")
+            const b = document.getElementById("b")
+            b.style.background="yellow"
+
+
+     form.addEventListener("submit", function (event) {
+      event.preventDefault();
+            const userPassword = document.getElementById("password").value;
+            if (userPassword.length < 6) {
+                displayText.textContent = "your password is weak"
+            }
+            else if(userpssword.length<10){
+                displayText.textContent="your password is medium"
+            }
+        });
+    </script>
+</body>
+
+</html>
